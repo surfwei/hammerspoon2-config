@@ -1,0 +1,12 @@
+{
+  "compilerOptions": {
+    "checkJs": true,
+    "noEmit": true,
+    "strict": true,
+    "skipLibCheck": true,
+    "target": "ES2023",
+    "module": "CommonJS"
+  },
+  "files": ["/Applications/Hammerspoon 2.app/Contents/Resources/hammerspoon.d.ts"],
+  "include": ["init.js", "lib/**/*.js"]
+}

@@ -1,0 +1,12 @@
+{
+  "name": "hammerspoon2-config",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Third-party JS libraries for Hammerspoon 2.\nRun `pnpm run bundle` after adding packages with `pnpm add <package>`.",
+  "dependencies": {},
+  "scripts": {
+    "bundle": "node bundle.js",
+    "web": "node keymap-web.js",
+    "test": "node --test test/keymap.test.js"
+  }
+}
