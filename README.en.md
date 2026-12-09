@@ -16,7 +16,7 @@ Actions include sending keystrokes, typing text, launching or focusing apps, con
    pnpm run web
    ```
 
-4. Open the [local settings page](http://127.0.0.1:47329/). Press `Ctrl+C` in the terminal to stop the server. Active mappings stay in effect.
+4. Open the [local settings page](http://127.0.0.1:47329/). Press `Ctrl+C` or close the terminal tab running the command to stop the server. Active mappings stay in effect. If the server is already running, `pnpm run web` can take over and stop it.
 
 ## Edit mappings
 
